@@ -52,4 +52,4 @@ For date day:
 
 All calendar options are math expressions, you can use `width` and `height` string to make calculations with the icon size.
 
-For any report, feel free to add an issue (here)[https://github.com/va2ron1/toonsy/issues/new] or contact me on Twitter @va2ron1
+For any report, feel free to add an issue [here](https://github.com/va2ron1/toonsy/issues/new) or contact me on Twitter @va2ron1
