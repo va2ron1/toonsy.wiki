@@ -41,15 +41,17 @@ The theme will require this file, containing the preview icon and the theme name
 
 Also there are extra options for the calendar app.
 For date name:
-* `dateX` - horizontal position
+* `dateX` - horizontal position 
 * `dateY` - vertical position
 * `dateFontSize` - font size
+* `dateColor` - hex color
 
 For date day:
 * `dayX` - horizontal position
 * `dayY` - vertical position
 * `dayFontSize` - font size
+* `dayColor` - hex color
 
-All calendar options are math expressions, you can use `width` and `height` string to make calculations with the icon size.
+All calendar options are math expressions (except colors), you can use `width` and `height` string to make calculations with the icon size.
 
 For any report, feel free to add an issue [here](https://github.com/va2ron1/toonsy/issues/new) or contact me on Twitter @va2ron1
