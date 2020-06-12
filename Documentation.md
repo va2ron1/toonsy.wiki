@@ -10,8 +10,8 @@ Fingal themes also works with Toonsy, for that you will need Fingal Dummy from m
 
 ## Structure
  * Example.theme <- **directory**
-   * Icons <- **directory**
-   * Info.plist
+   * [Icons](#icons) <- **directory**
+   * [Info.plist](#Info)
    * preview.png
 
 ## Icons
@@ -25,5 +25,31 @@ For Dark Mode, the respective icon should end with `-dark`.
 * com.apple.Music.gif
 * com.apple.Music-dark.gif
 
-## Theme
-The will require 
+## Info
+The theme will require this file, containing the preview icon and the theme name.
+`<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>icon</key>
+	<string>preview.png</string>
+	<key>displayName</key>
+	<string>Example Theme</string>
+</dict>
+</plist>
+`
+
+Also there are extra options for the calendar app.
+For date name:
+* `dateX` - horizontal position
+* `dateY` - vertical position
+* `dateFontSize` - font size
+
+For date day:
+* `dayX` - horizontal position
+* `dayY` - vertical position
+* `dayFontSize` - font size
+
+All calendar options are math expressions, you can use `width` and `height` string to make calculations with the icon size.
+
+For any report, feel free to add an issue (here)[https://github.com/va2ron1/toonsy/issues/new] or contact me on Twitter @va2ron1
